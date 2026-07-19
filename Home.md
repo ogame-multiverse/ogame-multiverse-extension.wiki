@@ -1,36 +1,37 @@
 # OGame Multiverse
-OGame Multiverse est une extension de navigateur conçue pour les joueurs gérant plusieurs comptes ou univers OGame simultanément. Elle centralise le suivi de vos sessions de jeu dans un panneau latéral du navigateur pour vous aider à mieux gérer votre temps d'inactivité sur chaque univers.
+
+OGame Multiverse is a browser extension designed for players managing multiple OGame accounts or universes simultaneously. It centralizes the tracking of your game sessions in a side panel of the browser to help you better manage your inactivity time on each universe.
 
 <img width="1400" height="488" alt="image" src="https://github.com/user-attachments/assets/6ab1311c-b57a-4746-8836-67e4fdd87a83" />
 
-## Fonctionnalités
-### Monitoring Multi-Univers
-- L'extension détecte et liste automatiquement tous les univers OGame ouverts dans votre navigateur depuis son activation. Vous avez ainsi une vue d'ensemble immédiate de vos instances de jeu en cours.
+## Main Features
 
-## Suivi d'Inactivité
-Pour chaque univers: 
-- Visualisez le temps écoulé depuis la dernière interaction (actualisation ou navigation) sur l'onglet correspondant. Cette fonctionnalité vous permet d'identifier rapidement les onglets qui nécessitent votre attention.
-- Définissez un seuil d'alerte (en minutes). L'extension vous notifie visuellement dès qu'aucune interaction n'a été détectée sur l'onglet depuis ce délai.
-- Un bouton permet d'ouvrir directement l'onglet correspondant et de le rafraîchir simultanément.
+### Multi-Universe Monitoring
+- The extension automatically detects and lists all OGame universes opened in your browser since it was activated. You get an immediate overview of your ongoing game instances.
+
+## Inactivity Tracking
+For each universe:
+- View the time elapsed since the last interaction (refresh or navigation) on the corresponding tab. This feature allows you to quickly identify tabs that require your attention.
+- Set a custom alert threshold (in minutes). The extension visually notifies you as soon as no interaction has been detected on the tab since that delay.
+- A button allows you to directly open the corresponding tab and refresh it simultaneously.
 
 > [!NOTE]
-> L'ouverture de l'onglet et son rafraîchissement sont des actions manuelles, équivalentes à un rafraîchissement classique du navigateur. Il n'y a aucune automatisation dans ce processus.
+> Opening the tab and refreshing it are manual actions, equivalent to a standard browser refresh. There is no automation in this process.
 
-## Monitoring des événements
-Affichez le contenu de votre Event Box directement dans l'extension. Chaque indicateur est personnalisable et peut être désactivé selon vos préférences :
-- Suivi distinct des flottes propres, amicales et hostiles.
-- Affichage du nombre de messages non lus.
-- Affichage du nombre de messages de chat non lus.
+## Event Monitoring
+Display the content of your Event Box directly in the extension. Each indicator is customizable and can be disabled according to your preferences:
+- Distinct tracking of your own, friendly, and hostile fleets.
+- Display of the number of unread messages.
+- Display of the number of unread chat messages.
 
 > [!WARNING]
-> La précision de ce monitoring dépend de deux facteurs :
-> - Gestion du navigateur : Lorsqu'un onglet est inactif, les navigateurs modernes peuvent suspendre ou "geler" les processus en arrière-plan pour économiser la mémoire, ce qui peut interrompre la mise à jour des données.
-> - État de la session : Si votre session de jeu a expiré (déconnexion par le serveur OGame), l'extension ne sera plus en mesure de récupérer les dernières informations de votre Event Box.
+> The accuracy of this monitoring depends on two factors:
+> - Browser management: When a tab is inactive, modern browsers may suspend or "freeze" background processes to save memory, which may interrupt data updates.
+> - Session status: If your game session has expired (disconnection by the OGame server), the extension will no longer be able to retrieve the latest information from your Event Box.
 
-> [!Note]
-> Le monitoring des événements n'est affiché que lorsqu'un onglet d'univers OGame est actif.
+> [!NOTE]
+> Event monitoring is only displayed when an OGame universe tab is active.
 >
-> Si ce n'est pas le cas, alors seul le rappel d'inactivité est disponnible:
+> If this is not the case, then only the inactivity reminder is available:
 >
-> <img width="353" height="285" alt="image" src="https://github.com/user-attachments/assets/5774c913-625b-4d57-a11a-b8426f2e6662" />
-
+> <img width="347" height="282" alt="image" src="https://github.com/user-attachments/assets/4c4f0c9a-2fe4-4717-8830-9477826494c5" />

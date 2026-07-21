@@ -2,12 +2,9 @@ OGame Multiverse is a browser extension designed for players managing multiple O
 
 <img width="1050" height="366" alt="image" src="https://github.com/user-attachments/assets/6ab1311c-b57a-4746-8836-67e4fdd87a83" />
 
-## Features
+## Multi-Universe Monitoring & Inactivity Tracking
+The extension automatically detects and lists all OGame universes opened in your browser since it was activated. You get an immediate overview of your ongoing game instances.
 
-### Multi-Universe Monitoring
-- The extension automatically detects and lists all OGame universes opened in your browser since it was activated. You get an immediate overview of your ongoing game instances.
-
-## Inactivity Tracking
 For each universe:
 - View the time elapsed since the last interaction (refresh or navigation) on the corresponding tab. This feature allows you to quickly identify tabs that require your attention.
 - Set a custom alert threshold (in minutes). The extension visually notifies you as soon as no interaction has been detected on the tab since that delay.

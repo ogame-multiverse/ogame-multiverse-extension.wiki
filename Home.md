@@ -2,7 +2,7 @@ OGame Multiverse is a browser extension designed for players managing multiple O
 
 <img width="1050" height="366" alt="image" src="https://github.com/user-attachments/assets/6ab1311c-b57a-4746-8836-67e4fdd87a83" />
 
-## Main Features
+## Features
 
 ### Multi-Universe Monitoring
 - The extension automatically detects and lists all OGame universes opened in your browser since it was activated. You get an immediate overview of your ongoing game instances.

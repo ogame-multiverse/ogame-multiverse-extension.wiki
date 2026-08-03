@@ -1,5 +1,9 @@
 OGame Multiverse is a browser extension designed for players managing multiple OGame accounts or universes simultaneously. It centralizes the tracking of your game sessions in a side panel of the browser to help you better manage your inactivity time on each universe.
 
+> [!WARNING]
+> This extension is currently awaiting official validation on [OGame Origin](https://forum.origin.ogame.gameforge.com/forum/board/12-submissions-api-requests/) and is not yet among the officially tolerated tools. Use at your own risk. The author shall not be held responsible under any circumstances for any consequences or penalties arising from its use.
+
+
 <img width="1050" height="366" alt="image" src="https://github.com/user-attachments/assets/6ab1311c-b57a-4746-8836-67e4fdd87a83" />
 
 ## Multi-Universe Monitoring & Inactivity Tracking

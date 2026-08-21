@@ -4,11 +4,11 @@
 
 OGame Multiverse is a browser extension designed for players managing multiple OGame accounts or universes simultaneously. It centralizes the tracking of your game sessions in a side panel of the browser to help you better manage your inactivity time on each universe.
 
-> [!NOTE]
-> This extension is tolerated since version 1.2.0.0 => [related topic on OGame Origin](https://forum.origin.ogame.gameforge.com/forum/thread/535-ogame-multiverse/?postID=1535#post1535).
+Tolerated since version 1.2.0.0: [related topic on OGame Origin](https://forum.origin.ogame.gameforge.com/forum/thread/535-ogame-multiverse/?postID=1535#post1535).
 
 
-<img width="1050" height="366" alt="image" src="https://github.com/user-attachments/assets/6ab1311c-b57a-4746-8836-67e4fdd87a83" />
+<img width="981" height="488" alt="image" src="https://github.com/user-attachments/assets/55803234-547f-4702-a5f4-bc3f9a2528b9" />
+
 
 ## Multi-Universe Monitoring & Inactivity Tracking
 The extension automatically detects and lists all OGame universes opened in your browser since it was activated. You get an immediate overview of your ongoing game instances.
@@ -16,28 +16,32 @@ The extension automatically detects and lists all OGame universes opened in your
 For each universe:
 - View the time elapsed since the last interaction (refresh or navigation) on the corresponding tab. This feature allows you to quickly identify tabs that require your attention.
 - Set a custom alert threshold (in minutes). The extension visually notifies you as soon as no interaction has been detected on the tab since that delay.
-- A button allows you to directly open the corresponding tab and refresh it simultaneously.
+- Click <img width="40" height="40" alt="image" src="https://github.com/user-attachments/assets/540c8feb-4933-4e05-9e8a-2836801f1099" /> to open the corresponding tab and refresh it simultaneously.
 
-> [!NOTE]
-> Opening the tab and refreshing it are manual actions, equivalent to a standard browser refresh. There is no automation in this process.
+### Tab Management
+
+* A **green bar** highlights the active OGame tab in the current window.
+* <img width="20" height="21" alt="image" src="https://github.com/user-attachments/assets/35112242-43e4-4d09-b719-2e2dc9856019" /> **Universe open in current window**: Hovering over this icon reveals <img width="22" height="17" alt="image" src="https://github.com/user-attachments/assets/152330c3-3dc1-48bf-9470-84b7bb95429e" />, allowing you to switch to that tab with a single click.
+* <img width="23" height="19" alt="image" src="https://github.com/user-attachments/assets/e37ecfe2-a586-4eff-8110-729812eda662" /> **Universe open in another window**: Hovering over this icon provides quick actions:
+  * **If open only in another window**: Displays <img width="17" height="18" alt="image" src="https://github.com/user-attachments/assets/71573ca5-992d-45f0-a251-37a926b715e0" />, allowing you to transfer the tab to your current window in one click.
+  * **If also open in the current window**: Displays <img width="16" height="14" alt="image" src="https://github.com/user-attachments/assets/c93863cf-5c4a-4205-85c9-ecfece5cd837" />, allowing you to close duplicate tabs across other windows with a single click.
+* <img width="19" height="20" alt="image" src="https://github.com/user-attachments/assets/4b6cbbba-68a9-4409-ba49-d8e8b67eb010" /> **Universe not open**: Indicates that the universe is not open in any window.
+
+
 
 ## Event Monitoring
-Display the content of your Event Box directly in the extension. Each indicator is customizable and can be disabled according to your preferences:
+Display the content of the last Event Box status you saw, directly in the extension. Each indicator is customizable and can be disabled according to your preferences:
 - Distinct tracking of your own, friendly, and hostile fleets.
 - Display of the number of unread messages.
 - Display of the number of unread chat messages.
-
-> [!WARNING]
-> The accuracy of this monitoring depends on two factors:
-> - Browser management: When a tab is inactive, modern browsers may suspend or "freeze" background processes to save memory, which may interrupt data updates.
-> - Session status: If your game session has expired (disconnection by the OGame server), the extension will no longer be able to retrieve the latest information from your Event Box.
 
 > [!NOTE]
 > Event monitoring is only displayed when an OGame universe tab is active.
 >
 > If this is not the case, then only the inactivity reminder is available:
 >
-> <img width="347" height="282" alt="image" src="https://github.com/user-attachments/assets/4c4f0c9a-2fe4-4717-8830-9477826494c5" />
+> <img width="346" height="150" alt="image" src="https://github.com/user-attachments/assets/fba12279-da37-4bfb-bff9-1339e5723eb5" />
+
 
 
 

@@ -1,3 +1,7 @@
+<a href="https://chromewebstore.google.com/detail/mifkoaojgmldfkkkhfdofgjakfhdmaim">
+  <img width="206" height="58" alt="Disponible sur le Chrome Web Store" src="https://github.com/user-attachments/assets/cb67c61f-8b05-4130-ba16-ce1e0bc7e3d5" />
+</a>
+
 OGame Multiverse is a browser extension designed for players managing multiple OGame accounts or universes simultaneously. It centralizes the tracking of your game sessions in a side panel of the browser to help you better manage your inactivity time on each universe.
 
 > [!NOTE]
@@ -34,3 +38,6 @@ Display the content of your Event Box directly in the extension. Each indicator 
 > If this is not the case, then only the inactivity reminder is available:
 >
 > <img width="347" height="282" alt="image" src="https://github.com/user-attachments/assets/4c4f0c9a-2fe4-4717-8830-9477826494c5" />
+
+
+

@@ -1,6 +1,8 @@
 <a href="https://chromewebstore.google.com/detail/mifkoaojgmldfkkkhfdofgjakfhdmaim">
-  <img width="206" height="58" alt="Disponible sur le Chrome Web Store" src="https://github.com/user-attachments/assets/cb67c61f-8b05-4130-ba16-ce1e0bc7e3d5" />
-</a>
+  <img width="206" height="58" alt="Disponible sur le Chrome Web Store" src="https://github.com/user-attachments/assets/cb67c61f-8b05-4130-ba16-ce1e0bc7e3d5" /></a>
+<a href="https://addons.mozilla.org/addon/ogame-multiverse/">
+<img width="172" height="60" alt="image" src="https://github.com/user-attachments/assets/9f4a5bbc-e2bc-4a70-9861-acc7feadf935" /></a>
+
 
 OGame Multiverse is a browser extension designed for players managing multiple OGame accounts or universes simultaneously. It centralizes the tracking of your game sessions in a side panel of the browser to help you better manage your inactivity time on each universe.
 

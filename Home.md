@@ -3,7 +3,7 @@
 <a href="https://addons.mozilla.org/addon/ogame-multiverse/">
   <img width="172" height="60" alt="Get the Add-on" src="https://github.com/user-attachments/assets/9f4a5bbc-e2bc-4a70-9861-acc7feadf935" /></a>
 
-OGame Multiverse is a browser extension designed for players managing multiple OGame accounts or universes simultaneously. It centralizes session tracking in a dedicated side panel to help you monitor inactivity across all active universes, and lists the fleet events of all your universes in a single place.
+OGame Multiverse is a desktop-only browser extension designed for players managing multiple OGame accounts or universes simultaneously. It centralizes session tracking in a dedicated side panel to help you monitor inactivity across all active universes, and lists the fleet events of all your universes in a single place.
 
 Tolerated since version 1.2.0.0: [related topic on OGame Origin](https://forum.origin.ogame.gameforge.com/forum/thread/535-ogame-multiverse/?postID=1535#post1535).
 

@@ -19,7 +19,7 @@ The extension automatically detects and lists all OGame universes opened in your
 * **Last observed indicators:** fleets, unread messages, chat, fleet slots and expedition slots.
 * **Per-universe settings,** including fleet event tracking and the choice of the fleets to display.
 
-See [Universes Tab](Universes-Tab) for the details.
+See [Universes Tab](1-Universes-Tab) for the details.
 
 ## Events tab
 Lists the fleet events of all your universes, sorted by arrival time, with an optional timeline and real-time countdowns.

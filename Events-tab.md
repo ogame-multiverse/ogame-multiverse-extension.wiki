@@ -6,11 +6,16 @@ The **Events** tab lists the fleet events of all your universes, as seen by the 
 * Events from all universes are grouped by universe and sorted by arrival time.
 * Each universe section has a header with its tab management badges and its reload button.
 * The cards of the universe active in the current window are highlighted.
+<img width="649" height="760" alt="OgameMultiverse-Events-Compact" src="https://github.com/user-attachments/assets/2693f281-abf8-42cb-88e7-ee85f8dac5fc" />
+
 
 ## Optional Timeline
 Check **Show timeline** to display a timeline with markers every 15 minutes, linked by a rail:
 * A date badge appears when the day changes.
 * When many empty time slots follow one another, only the first and the last are displayed, linked by a dotted line.
+
+<img width="646" height="1199" alt="OgameMultiverse-Events-Timeline" src="https://github.com/user-attachments/assets/fe8530c8-9bd2-4f64-a459-825f52ee8cf6" />
+
 
 ## Real-Time Countdowns
 * Countdowns update every second, using the formats `Xd XXh`, `Xh XXm` or `Xm XXs`.

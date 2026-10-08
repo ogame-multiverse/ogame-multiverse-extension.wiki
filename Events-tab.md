@@ -47,10 +47,18 @@ Filters let you choose, for each universe, which fleets are displayed in the Eve
 
 ## Ghost Fleet Detection
 Ghost fleets are detected by their mission type and composition. Only your own fleets can be flagged as ghost.
-* **Espionage:** the fleet is not made up solely of espionage probes and travels between one of your moons and position 16 of a system (outbound from the moon, or returning to it).
-* **Harvest:** the fleet is not made up solely of recyclers and is attached to a moon (origin on the outbound trip, destination on the return trip).
-* **Colonisation:** the fleet is not made up solely of colony ships and is attached to a moon (origin on the outbound trip, destination on the return trip).
-* **Deployment:** return trip only, from one of your own moons, carrying at least one resource.
+* **Espionage:** the fleet is not made up solely of espionage probes and travels between one of your moons and position 16 of a system (outbound from the moon, or returning to it). 
+
+* **Harvest:** the fleet is not made up solely of recyclers and is attached to a moon (origin on the outbound trip, destination on the return trip). 
+* **Colonisation:** the fleet is not made up solely of colony ships and is attached to a moon (origin on the outbound trip, destination on the return trip). 
+
+* **Deployment:** return trip only, from one of your own moons, carrying at least one resource. 
+
+<img width="336" height="142" alt="image" src="https://github.com/user-attachments/assets/6c92a198-ba4f-4f0a-ac41-7566a6c73fef" />
+<img width="332" height="121" alt="image" src="https://github.com/user-attachments/assets/cef4cd02-8ac0-4aaa-a641-888a7d0c44d7" />
+<img width="335" height="121" alt="image" src="https://github.com/user-attachments/assets/4eb398b9-e8d8-4a4c-9cfc-7995319ccef1" />
+<img width="333" height="63" alt="image" src="https://github.com/user-attachments/assets/2a7d9c14-1652-4deb-b2e7-f42986bde71c" />
+
 
 ## See also
 * [Universes Tab](Universes-Tab): dashboard, indicators, tab management and universe settings.

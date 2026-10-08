@@ -1,6 +1,6 @@
-The **Events** tab lists the fleet events of all your universes, as seen by the player. Like the fleet counters of the [[Universes tab](https://claude.ai/chat/Universes-Tab)](Universes-Tab), events reflect the state of the universe the last time it was viewed.
+The **Events** tab lists the fleet events of all your universes, as seen by the player. Like the fleet counters of the [Universes tab](Universes-Tab), events reflect the state of the universe the last time it was viewed.
 
-> **Fleet event tracking is disabled by default.** It is enabled per universe, in the *Events tracking* group of the [[universe settings](https://claude.ai/chat/Universes-Tab#universe-settings)](Universes-Tab#universe-settings). The Events tab is only displayed while at least one universe has it enabled: it disappears when you disable the last one, and reappears as soon as you enable one. This applies to every open side panel; if you were on the Events tab when it disappears, the side panel switches back to the Universes tab.
+> **Fleet event tracking is disabled by default.** It is enabled per universe, in the *Events tracking* group of the [universe settings](Universes-Tab#universe-settings). The Events tab is only displayed while at least one universe has it enabled: it disappears when you disable the last one, and reappears as soon as you enable one. This applies to every open side panel; if you were on the Events tab when it disappears, the side panel switches back to the Universes tab.
 
 ## Chronological Fleet List
 * Events from all universes are grouped by universe and sorted by arrival time.
@@ -18,13 +18,13 @@ Check **Show timeline** to display a timeline with markers every 15 minutes, lin
 * A tooltip shows the exact arrival time.
 
 ## Fleet Ownership
-Each fleet is flagged as **own**, **hostile** or **friendly**. Some missions are considered friendly even when the fleet is not yours: transport, ACS defend, exploration and anomaly reward delivery. Returning fleets and [[ghost fleets](https://claude.ai/chat/716fd76b-d01d-449f-861f-dc3506cb0eff#ghost-fleet-detection)](#ghost-fleet-detection) have their own style.
+Each fleet is flagged as **own**, **hostile** or **friendly**. Some missions are considered friendly even when the fleet is not yours: transport, ACS defend, exploration and anomaly reward delivery. Returning fleets and [ghost fleets](#ghost-fleet-detection) have their own style.
 
 ## Automatic Grouping
 Consecutive fleets are merged into a single group when they share the same mission, the same return status, the same ownership (own or not), the same ghost status, and arrival times at most 5 minutes apart. Hovering a group shows the details of its sub-cards, each with its own countdown.
 
 ## Fleet Event Filters
-Filters let you choose, for each universe, which fleets are displayed in the Events tab. **They are configured from the [[Universes tab](https://claude.ai/chat/Universes-Tab#universe-settings)](Universes-Tab#universe-settings)**, in the *Events tracking* group of the universe settings: the matrix is displayed below the *Enable fleets tracking* option, and only while that option is enabled.
+Filters let you choose, for each universe, which fleets are displayed in the Events tab. **They are configured from the [Universes tab](Universes-Tab#universe-settings)**, in the *Events tracking* group of the universe settings: the matrix is displayed below the *Enable fleets tracking* option, and only while that option is enabled.
 
 * **One row per mission type, one column per ownership** (*Own*, *Friendly*, *Hostile*). Combinations that cannot exist have no checkbox.
 * **Rows are organized as follows:**
@@ -45,4 +45,4 @@ Ghost fleets are detected by their mission type and composition. Only your own f
 * **Deployment:** return trip only, from one of your own moons, carrying at least one resource.
 
 ## See also
-* [[Universes Tab](https://claude.ai/chat/Universes-Tab)](Universes-Tab): dashboard, indicators, tab management and universe settings.
+* [Universes Tab](Universes-Tab): dashboard, indicators, tab management and universe settings.

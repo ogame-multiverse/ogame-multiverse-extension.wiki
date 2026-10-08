@@ -22,6 +22,9 @@ Check **Show timeline** to display a timeline with markers every 15 minutes, lin
 * Once the arrival time has passed, the card switches to a "finished" state.
 * A tooltip shows the exact arrival time.
 
+<img width="588" height="255" alt="Ogame" src="https://github.com/user-attachments/assets/a8690ebe-a509-419d-9aa8-94583520d3f2" />
+
+
 ## Fleet Ownership
 Each fleet is flagged as **own**, **hostile** or **friendly**. Some missions are considered friendly even when the fleet is not yours: transport, ACS defend, exploration and anomaly reward delivery. Returning fleets and [ghost fleets](#ghost-fleet-detection) have their own style.
 
@@ -31,12 +34,8 @@ Consecutive fleets are merged into a single group when they share the same missi
 ## Fleet Event Filters
 Filters let you choose, for each universe, which fleets are displayed in the Events tab. **They are configured from the [Universes tab](Universes-Tab#universe-settings)**, in the *Events tracking* group of the universe settings: the matrix is displayed below the *Enable fleets tracking* option, and only while that option is enabled.
 
-* **One row per mission type, one column per ownership** (*Own*, *Friendly*, *Hostile*). Combinations that cannot exist have no checkbox.
-* **Rows are organized as follows:**
-  * *Ungrouped:* Ghost, Expedition.
-  * *Military:* Attack, Espionage, Moon destruction, Missile attack, ACS defend.
-  * *Civil:* Transport, Deployment, Harvest, Colonisation, Exploration.
-  * *Anomalies:* Anomaly encounter, Reward delivery.
+<img width="344" height="536" alt="image" src="https://github.com/user-attachments/assets/86e4210e-115f-4c55-8a6f-9c7445891628" />
+
 * Attack and ACS attack share a single row, as do anomaly encounter and ACS anomaly encounter.
 * **Ghost:** when checked, ghost fleets are always displayed, whatever the filters of their mission type. When unchecked, they follow the regular filters. This lets you hide your espionage fleets while still seeing the ones flagged as ghost.
 * **Check all** and **Uncheck all** buttons set every box at once.

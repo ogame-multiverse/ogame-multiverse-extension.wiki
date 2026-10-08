@@ -1,0 +1,48 @@
+The **Events** tab lists the fleet events of all your universes, as seen by the player. Like the fleet counters of the [[Universes tab](https://claude.ai/chat/Universes-Tab)](Universes-Tab), events reflect the state of the universe the last time it was viewed.
+
+> **Fleet event tracking is disabled by default.** It is enabled per universe, in the *Events tracking* group of the [[universe settings](https://claude.ai/chat/Universes-Tab#universe-settings)](Universes-Tab#universe-settings). The Events tab is only displayed while at least one universe has it enabled: it disappears when you disable the last one, and reappears as soon as you enable one. This applies to every open side panel; if you were on the Events tab when it disappears, the side panel switches back to the Universes tab.
+
+## Chronological Fleet List
+* Events from all universes are grouped by universe and sorted by arrival time.
+* Each universe section has a header with its tab management badges and its reload button.
+* The cards of the universe active in the current window are highlighted.
+
+## Optional Timeline
+Check **Show timeline** to display a timeline with markers every 15 minutes, linked by a rail:
+* A date badge appears when the day changes.
+* When many empty time slots follow one another, only the first and the last are displayed, linked by a dotted line.
+
+## Real-Time Countdowns
+* Countdowns update every second, using the formats `Xd XXh`, `Xh XXm` or `Xm XXs`.
+* Once the arrival time has passed, the card switches to a "finished" state.
+* A tooltip shows the exact arrival time.
+
+## Fleet Ownership
+Each fleet is flagged as **own**, **hostile** or **friendly**. Some missions are considered friendly even when the fleet is not yours: transport, ACS defend, exploration and anomaly reward delivery. Returning fleets and [[ghost fleets](https://claude.ai/chat/716fd76b-d01d-449f-861f-dc3506cb0eff#ghost-fleet-detection)](#ghost-fleet-detection) have their own style.
+
+## Automatic Grouping
+Consecutive fleets are merged into a single group when they share the same mission, the same return status, the same ownership (own or not), the same ghost status, and arrival times at most 5 minutes apart. Hovering a group shows the details of its sub-cards, each with its own countdown.
+
+## Fleet Event Filters
+Filters let you choose, for each universe, which fleets are displayed in the Events tab. **They are configured from the [[Universes tab](https://claude.ai/chat/Universes-Tab#universe-settings)](Universes-Tab#universe-settings)**, in the *Events tracking* group of the universe settings: the matrix is displayed below the *Enable fleets tracking* option, and only while that option is enabled.
+
+* **One row per mission type, one column per ownership** (*Own*, *Friendly*, *Hostile*). Combinations that cannot exist have no checkbox.
+* **Rows are organized as follows:**
+  * *Ungrouped:* Ghost, Expedition.
+  * *Military:* Attack, Espionage, Moon destruction, Missile attack, ACS defend.
+  * *Civil:* Transport, Deployment, Harvest, Colonisation, Exploration.
+  * *Anomalies:* Anomaly encounter, Reward delivery.
+* Attack and ACS attack share a single row, as do anomaly encounter and ACS anomaly encounter.
+* **Ghost:** when checked, ghost fleets are always displayed, whatever the filters of their mission type. When unchecked, they follow the regular filters. This lets you hide your espionage fleets while still seeing the ones flagged as ghost.
+* **Check all** and **Uncheck all** buttons set every box at once.
+* Every box is checked by default. Filters only hide events in the Events tab: they apply to outbound and return trips, and do not affect the indicators of the Universes tab.
+
+## Ghost Fleet Detection
+Ghost fleets are detected by their mission type and composition. Only your own fleets can be flagged as ghost.
+* **Espionage:** the fleet is not made up solely of espionage probes and travels between one of your moons and position 16 of a system (outbound from the moon, or returning to it).
+* **Harvest:** the fleet is not made up solely of recyclers and is attached to a moon (origin on the outbound trip, destination on the return trip).
+* **Colonisation:** the fleet is not made up solely of colony ships and is attached to a moon (origin on the outbound trip, destination on the return trip).
+* **Deployment:** return trip only, from one of your own moons, carrying at least one resource.
+
+## See also
+* [[Universes Tab](https://claude.ai/chat/Universes-Tab)](Universes-Tab): dashboard, indicators, tab management and universe settings.

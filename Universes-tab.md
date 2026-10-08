@@ -39,4 +39,4 @@ Click the gear button of a universe to open its settings. They are organized in 
 * **Delete universe data:** Removes the universe and its data from the extension. To avoid accidents, the button asks for a confirmation: after the first click, it is briefly locked, then you can either confirm or cancel (with the **Cancel** button, or by clicking elsewhere).
 
 ## See also
-* [[Events Tab](https://claude.ai/chat/Events-Tab)](Events-Tab): fleet events, filters and ghost fleets.
+* [[Events Tab](https://github.com/ogame-multiverse/ogame-multiverse-extension/wiki/Universes-tab)](Events-Tab): fleet events, filters and ghost fleets.

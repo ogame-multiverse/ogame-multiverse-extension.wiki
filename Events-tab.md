@@ -31,6 +31,10 @@ Each fleet is flagged as **own**, **hostile** or **friendly**. Some missions are
 ## Automatic Grouping
 Consecutive fleets are merged into a single group when they share the same mission, the same return status, the same ownership (own or not), the same ghost status, and arrival times at most 5 minutes apart. Hovering a group shows the details of its sub-cards, each with its own countdown.
 
+<img width="331" height="62" alt="image" src="https://github.com/user-attachments/assets/48bb3a92-9729-428f-bc83-871b2a378304" />
+
+
+
 ## Fleet Event Filters
 Filters let you choose, for each universe, which fleets are displayed in the Events tab. **They are configured from the [Universes tab](Universes-Tab#universe-settings)**, in the *Events tracking* group of the universe settings: the matrix is displayed below the *Enable fleets tracking* option, and only while that option is enabled.
 

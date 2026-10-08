@@ -1,4 +1,4 @@
-The **Universes** tab lists all the OGame universes opened in your browser and gives you an immediate overview of your active game instances. It is also where the settings of each universe are found, including those of the [[Events tab](https://claude.ai/chat/Events-Tab)](Events-Tab).
+The **Universes** tab lists all the OGame universes opened in your browser and gives you an immediate overview of your active game instances. It is also where the settings of each universe are found, including those of the [Events tab](Events-Tab).
 
 ## Universe Dashboard
 * **Flexible Layout:** Display universes in either a list or grid format, dynamically adapting to the side panel width.
@@ -35,8 +35,8 @@ Click the gear button of a universe to open its settings. They are organized in 
 
 * **Alert threshold:** The inactivity delay (in minutes) after which the universe is flagged as needing a refresh.
 * **Last observed indicators:** Show or hide each indicator of the universe (hostile, friendly and own fleets, messages, chat, fleet slots, expedition slots).
-* **Events tracking:** Enable or disable fleet event tracking for the universe. When it is enabled, a matrix lets you choose which fleets are displayed in the Events tab: see [[Fleet Event Filters](https://claude.ai/chat/Events-Tab#fleet-event-filters)](Events-Tab#fleet-event-filters).
+* **Events tracking:** Enable or disable fleet event tracking for the universe. When it is enabled, a matrix lets you choose which fleets are displayed in the Events tab: see [Fleet Event Filters](Events-Tab#fleet-event-filters).
 * **Delete universe data:** Removes the universe and its data from the extension. To avoid accidents, the button asks for a confirmation: after the first click, it is briefly locked, then you can either confirm or cancel (with the **Cancel** button, or by clicking elsewhere).
 
 ## See also
-* [[Events Tab](https://github.com/ogame-multiverse/ogame-multiverse-extension/wiki/Universes-tab)](Events-Tab): fleet events, filters and ghost fleets.
+* [Events Tab](Events-Tab): fleet events, filters and ghost fleets.

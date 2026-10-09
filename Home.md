@@ -11,6 +11,17 @@ Tolerated since version 1.2.0.0: [related topic on OGame Origin](https://forum.o
 
 The side panel is organized in two tabs.
 
+## Open the side panel
+OGame Multiverse lives in your browser's side panel. You can open it in several ways:
+
+* **Extension icon (Chrome):** click the OGame Multiverse icon in the browser toolbar.
+* **Keyboard shortcut:** press `Ctrl+Space`.
+* **Context menu:** choose the **OGame Multiverse - Toggle side panel** entry.
+* **In-page button (Chrome only):** click the button displayed directly on OGame pages. It is not available on Firefox.
+
+The keyboard shortcut, the context menu entry and the in-page button toggle the panel: using them again closes it. The keyboard shortcut can be changed in your browser's extension shortcut settings (`chrome://extensions/shortcuts` on Chrome, *Manage Extension Shortcuts* in the add-ons page on Firefox).
+
+
 ## Universes tab
 The extension automatically detects and lists all OGame universes opened in your browser, giving you an immediate overview of active game instances.
 

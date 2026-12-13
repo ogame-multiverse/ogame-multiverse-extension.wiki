@@ -47,7 +47,7 @@ Filters let you choose, for each universe, which fleets are displayed in the Eve
 
 ## Ghost Fleet Detection
 Ghost fleets are detected by their mission type and composition. Only your own fleets can be flagged as ghost.
-* **Espionage:** the fleet is not made up solely of espionage probes and travels between one of your moons and position 16 of a system (outbound from the moon, or returning to it).
+* **Travel:** the fleet travels between one of your moons and position 16 of a system (outbound from the moon, or returning to it).
 * **Harvest:** the fleet is not made up solely of recyclers and is attached to a moon (origin on the outbound trip, destination on the return trip).
 * **Colonisation:** the fleet is not made up solely of colony ships and is attached to a moon (origin on the outbound trip, destination on the return trip).
 * **Deployment:** return trip only, from one of your own moons, carrying at least one resource.

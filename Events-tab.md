@@ -53,7 +53,7 @@ Ghost fleets are detected by their mission type and composition. Only your own f
 * **Deployment:** return trip only, from one of your own moons, carrying at least one resource.
 
 <img width="336" height="142" alt="image" src="https://github.com/user-attachments/assets/6c92a198-ba4f-4f0a-ac41-7566a6c73fef" />
-<img width="332" height="121" alt="image" src="https://github.com/user-attachments/assets/cef4cd02-8ac0-4aaa-a641-888a7d0c44d7" />
+<img width="362" height="120" alt="image" src="https://github.com/user-attachments/assets/1632ad14-2df0-4452-ad9e-040a80267036" />
 <img width="335" height="121" alt="image" src="https://github.com/user-attachments/assets/4eb398b9-e8d8-4a4c-9cfc-7995319ccef1" />
 <img width="333" height="63" alt="image" src="https://github.com/user-attachments/assets/2a7d9c14-1652-4deb-b2e7-f42986bde71c" />
 
